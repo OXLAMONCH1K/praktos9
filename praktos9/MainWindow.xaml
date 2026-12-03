@@ -1,0 +1,25 @@
+﻿<Window x:Class="praktos9.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа 9, вариант 5"
+        Height="400" Width="500">
+
+    <StackPanel Margin="20">
+
+        <TextBlock Text="Массив в диапазоне [-100; 100]"
+                   FontSize="14" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <Button x:Name="btnStart" Content="Заполнить и посчитать"
+                Width="200" Height="35" Click="btnStart_Click" Margin="0,5"/>
+
+        <Button x:Name="btnExit" Content="Выход"
+                Width="200" Height="35" Click="btnExit_Click" Margin="0,5"/>
+
+        <Button x:Name="btnAbout" Content="О программе"
+                Width="200" Height="35" Click="btnAbout_Click" Margin="0,5"/>
+        <TextBlock x:Name="lblResult" Text=""
+                   FontSize="13" Margin="0,15,0,0"
+                   TextWrapping="Wrap"/>
+
+    </StackPanel>
+</Window>
